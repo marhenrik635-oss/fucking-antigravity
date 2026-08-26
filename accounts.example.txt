@@ -1,0 +1,10 @@
+# Contoh format akun (bisa multi-email, password default di header)
+30 email 3 hari
+pasword: password_kamu_disini
+extgl.29/8/26
+jam:22 45
+id: sample
+==================
+user1@domainkamu.com
+user2@domainkamu.com
+user3@domainkamu.com

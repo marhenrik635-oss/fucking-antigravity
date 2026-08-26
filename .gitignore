@@ -1,0 +1,25 @@
+# Sensitive data & credentials (DO NOT COMMIT)
+accounts.txt
+activation_results.json
+refresh_tokens.txt
+activated_account.json
+*.json
+!accounts.example.json
+
+# Debug & temporary files
+debug_*.png
+debug_*.py
+test_*.py
+downloaded_files/
+*.bak*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
